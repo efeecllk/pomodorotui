@@ -1,7 +1,13 @@
 [package]
-name = "pomodrotui"
+name = "pomodorotui"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
+authors = ["Efe Çelik"]
+description = "A beautiful terminal-based Pomodoro timer built with Rust and Ratatui"
+license = "MIT"
+repository = "https://github.com/efeecllk/pomodorotui"
+keywords = ["pomodoro", "timer", "tui", "productivity", "terminal"]
+categories = ["command-line-utilities", "development-tools"]
 
 [dependencies]
 ratatui = "0.29"
